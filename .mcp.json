@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "truedy": {
+      "type": "http",
+      "url": "https://mcp.truedy.ai/mcp",
+      "note": "Official Truedy MCP server. Uses OAuth: you sign in to Truedy and choose the workspaces and the access level (Read, Write, or Spend and irreversible). Only the tools your level allows are available. Actions that place calls, launch campaigns, buy or release phone numbers, book or cancel appointments, or delete data need a second explicit confirmation. Nothing is sold through the server; Spend-level actions use the user's existing Truedy workspace credits."
+    }
+  }
+}

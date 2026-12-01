@@ -1,0 +1,13 @@
+{
+  "name": "truedy",
+  "version": "1.0.0",
+  "description": "Manage Truedy AI voice agents, calls, contacts, campaigns, phone numbers, knowledge and bookings from Grok.",
+  "author": {
+    "name": "Truedy",
+    "url": "https://truedy.ai"
+  },
+  "homepage": "https://truedy.ai",
+  "repository": "https://github.com/truedy/truedy-mcp",
+  "license": "MIT",
+  "keywords": ["truedy", "truedy voice agents", "truedy calls", "truedy campaigns"]
+}
